@@ -1,0 +1,5 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"SW1";"1825232-1_TEC";1;"1825232-1";;;
+2;"D6,D1,D2,D4,D5,D3";"LED_LTST-C150GKT_LTO";6;"LED";;;
+3;"R5,R6,R3,R2,R4,R1";"R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal";6;"R";;;
+4;"BT2";"BAT_BAT-HLD-001-THM";1;"BAT-HLD-001-THM";;;
