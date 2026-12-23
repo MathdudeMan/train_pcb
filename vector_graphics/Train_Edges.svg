@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="297mm"
+   height="210mm"
+   viewBox="0 0 297 210"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="Train_Edges.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.97386898"
+     inkscape:cx="326.53263"
+     inkscape:cy="349.12294"
+     inkscape:window-width="1398"
+     inkscape:window-height="1000"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Front"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path8"
+       style="fill:none;stroke:#000000;stroke-width:0.499999"
+       d="M 138.93971,128.5525 V 108.11413 88.096195 h 6.15033 v -6.944884 h -35.26217 v 6.944884 h 6.64521 v 10.476887 h -8.86933 c -0.087,-4.502136 -2.63021,-6.655697 -5.18064,-6.595444 -2.53239,0.05983 -5.072298,2.302283 -5.111768,6.595444 H 84.151606 c 1.77356,-7.177157 3.990946,-10.168516 5.530826,-15.771377 h 10e-5 -21.58605 l 5.508094,15.771377 h -10.99852 c -2.697548,5.240358 -5.33629,14.209798 0,24.579178 0,0 -4.964695,10.876 -5.372885,10.98667 -0.40819,0.11067 14.363907,0 14.363907,0 l 2.194098,-4.98973 c 1.98338,3.1963 5.42415,5.00629 9.23957,5.03776 3.83002,0.0316 7.83788,-2.58313 8.99574,-5.03776 1.25934,2.51407 6.43206,5.13742 10.396624,5.1736 4.01503,0.0366 9.96178,-3.09024 10.97282,-5.58112 1.27544,2.70829 4.83033,5.42365 9.54716,5.44528 4.73344,0.0217 7.5671,-1.96846 9.59707,-5.7703 z"
+       sodipodi:nodetypes="ccccccccccsccccccccsccscscscc" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Back" />
+</svg>
